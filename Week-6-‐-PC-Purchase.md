@@ -1,0 +1,15 @@
+| Type | Item | Price | Rationale |
+| :---- | :---- | :---- | :---- |
+| **CPU** | [Intel Core i5-14400F 2.5 GHz 10-Core Processor](https://pcpartpicker.com/product/QkP8TW/intel-core-i5-14400f-25-ghz-10-core-processor-bx8071514400f) | $176.79 @ Amazon | Budget CPU that has a lot performance and lower power consumption. Newer and affordable. |
+| **CPU Cooler** | [Cooler Master MasterLiquid 120L Core 71.93 CFM Liquid CPU Cooler](https://pcpartpicker.com/product/wkZXsY/cooler-master-masterliquid-120l-core-7193-cfm-liquid-cpu-cooler-mlw-d12m-a17pk-r1) | $68.98 @ Amazon | Affordable AIO from reliable brand |
+| **Thermal Compound** | [Arctic Silver 5 High-Density Polysynthetic Silver 3.5 g Thermal Paste](https://pcpartpicker.com/product/6RrG3C/arctic-silver-thermal-paste-as535g) | $5.95 @ Amazon | Necessary for keeping CPU cool |
+| **Motherboard** | [ASRock H610M-HDV/M.2+ D5 Micro ATX LGA1700 Motherboard](https://pcpartpicker.com/product/z7GhP6/asrock-h610m-hdvm2-d5-micro-atx-lga1700-motherboard-h610m-hdvm2-d5) | $94.35 @ Amazon | Compatible budget motherboard would need UEFI update. Only way to stay in budget |
+| **Memory** | [Corsair Vengeance 32 GB (2 x 16 GB) DDR5-4800 CL40 Memory](https://pcpartpicker.com/product/CMrRsY/corsair-vengeance-32-gb-2-x-16-gb-ddr5-4800-cl40-memory-cmk32gx5m2a4800c40) | $87.99 @ Amazon | Reliable brand and memory needed for desktop applications and publishing |
+| **Storage** | [Western Digital Blue SN580 500 GB M.2-2280 PCIe 4.0 X4 NVME Solid State Drive](https://pcpartpicker.com/product/kHRwrH/western-digital-blue-sn580-500-gb-m2-2280-pcie-40-x4-nvme-solid-state-drive-wds500g3b0e) | $32.99 @ Amazon | Most storage I use is cloud storage |
+| **Video Card** | [MSI VENTUS 2X OC GeForce RTX 3050 6GB 6 GB Video Card](https://pcpartpicker.com/product/TGMMnQ/msi-ventus-2x-oc-geforce-rtx-3050-6gb-6-gb-video-card-rtx-3050-ventus-2x-6g-oc) | $169.99 @ B\&H | Affordable video card doesn’t meet performance requirements but is decent. |
+| **Case** | [Cooler Master N400 ATX Mid Tower Case](https://pcpartpicker.com/product/wNrG3C/cooler-master-case-nse400kkn2) | $76.99 @ B\&H | Affordable case that is compatible with motherboard. |
+| **Power Supply** | [Cooler Master GX III GOLD 750 W 80+ Gold Certified Fully Modular ATX Power Supply](https://pcpartpicker.com/product/MtkH99/cooler-master-gx-iii-gold-750-w-80-gold-certified-fully-modular-atx-power-supply-mpx-7503-afag) | $139.99 @ Amazon | Modular power supply with some amount of power leftover decent brand |
+| **Operating System** | [Microsoft Windows 11 Home Retail \- USB 64-bit](https://pcpartpicker.com/product/hMYmP6/microsoft-windows-11-home-retail-usb-64-bit-haj-00108) | $134.49 @ Amazon | Necessary for system to run |
+| **Case Fan** | [Cooler Master SickleFlow 62 CFM 120 mm Fan](https://pcpartpicker.com/product/KsBhP6/cooler-master-sickleflow-120-62-cfm-120-mm-fan-mfx-b2nn-18npk-r1) | $10.34 @ Amazon | Airflow is needed. |
+| *Prices include shipping, taxes, rebates, and discounts* |  |  |  |
+| **Total** | **$998.85** |  |  |
