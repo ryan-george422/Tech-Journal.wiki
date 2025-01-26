@@ -4,7 +4,7 @@ A MAC address is unique identifier address for all media access controlled devic
 **How to get a MAC address.**
 A MAC address is assigned by a manufacturer. You can retrieve them through wireshark from a ping under the ICMP request and replies.
 
-**What is Wireshark and how to use it. **
+**What is Wireshark and how to use it.**
 Wireshark is a free, open-source program that visualizes the traffic of a network by showing a moving line, which represents the packets on the network.
 
 **How to find a protocol in Wireshark.**
