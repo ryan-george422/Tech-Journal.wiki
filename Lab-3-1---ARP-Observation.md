@@ -7,3 +7,4 @@ I still have trouble understanding ARP entirely as the switch only has the addre
 
 Make sure to document among other things, how to dump your arp cache in linux (see videos from module 2) in linux.  Make sure to reflect on this exercise as well.
 
+To dump your ARP cache in Linux, use the command "ip neigh show" in your terminal to show them -s -s -neigh flush all as it stores possible mac addresses at an ip address best for static ip addresses.
