@@ -24,3 +24,13 @@ When switches don’t know a MAC it will flood out
     - whatever comes in one comes out the others
 
 They ask with ARP which is the Addressing Resolution Protocol
+
+# MAC Addresses and ARP
+
+How do we know Comp C’s 
+
+NIC’s will only pickup MAC addresses it knows so it has to go through a router or switch which knows what it is.
+
+Other computers do not respond to the request.
+
+Next NIC is always default gateway from beginning. Layer 2 is always re-written as it crosses each router.
