@@ -1,0 +1,2 @@
+I had a bunch of trouble with the default gateway and settings actually saving. I have to also learn VLSM and subnetting more.
+I need to be able figure out how to troubleshoot better and learn the UI better.
