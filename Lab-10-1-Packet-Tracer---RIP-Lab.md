@@ -5,3 +5,4 @@ To configure in packet tracer we had to ensure all devices had the appropriate a
 While there were a limited number of routers in our case we had to enter in the first address that was unusable in /24 networks such as 192.168.30.0 and 10.10.20.0. 
 
 While I was able to connect the routers successfully I ran into issues remembering the first usable for each address.
+RIP is not inherently difficult to configure overall. I just got lost.
