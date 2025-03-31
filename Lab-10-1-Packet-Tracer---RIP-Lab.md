@@ -6,3 +6,5 @@ While there were a limited number of routers in our case we had to enter in the 
 
 While I was able to connect the routers successfully I ran into issues remembering the first usable for each address.
 RIP is not inherently difficult to configure overall. I just got lost.
+
+I am still going to have to write more instructions for myself regarding the interface of packet tracer.
